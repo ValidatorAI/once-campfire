@@ -57,3 +57,10 @@ Please see our [development guide](docs/development.md) for how to get Campfire 
 ## Security
 
 See [SECURITY.md](SECURITY.md) for how to report a vulnerability and a description of our trust model.
+
+
+## Simple VPS
+
+--env JOB_CONCURRENCY=1
+--env REDIS_MAXMEMORY=128mb
+--env REDIS_MAXMEMORY_POLICY=volatile-lru
